@@ -1,0 +1,17 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Docker Local Storage Files
+
+output_*/
+
+# Secrets & Environment Configurations
+.env
+
+# Python Caches & Compiled Buffers
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
